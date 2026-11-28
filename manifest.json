@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "ShortScroll - Auto Scroll for YouTube Shorts",
+  "short_name": "ShortScroll",
+  "version": "1.1.0",
+  "description": "Adds an autoscroll toggle above the Like button on YouTube Shorts. Moves to the next Short when one finishes.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yt-shorts-autoscroll@local.ext"
+    }
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.youtube.com/*",
+        "*://m.youtube.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+#ytsa-toggle-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  color: #fff;
+  padding: 0;
+}
+
+#ytsa-toggle-button .ytsa-icon {
+  width: 24px;
+  height: 24px;
+  fill: #fff;
+}
+
+#ytsa-toggle-button.ytsa-on {
+  background: #3ea6ff;
+}
+
+#ytsa-toggle-button.ytsa-on .ytsa-icon {
+  fill: #0f0f0f;
+}
+
+#ytsa-toggle-button .ytsa-label {
+  display: none;
+}
